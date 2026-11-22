@@ -95,7 +95,7 @@ function LikertRow({
   return (
     <div className="mt-4">
       <p className="text-sm text-cream/85">{label}</p>
-      <div className="mt-2 flex items-center gap-2">
+      <div className="mt-2 flex flex-wrap items-center gap-2">
         <span className="shrink-0 text-xs text-cream/50">Strongly disagree</span>
         {[1, 2, 3, 4, 5].map((n) => (
           <button
@@ -488,7 +488,7 @@ export default function CertificatePage() {
             {form.hackathon_participated === 'yes' && (
               <div className="mt-5">
                 <label className={LABEL}>How useful was the hackathon for applying what you learned?</label>
-                <div className="mt-2 flex items-center gap-2">
+                <div className="mt-2 flex flex-wrap items-center gap-2">
                   <span className="shrink-0 text-xs text-cream/50">Not useful</span>
                   {[1, 2, 3, 4, 5].map((n) => (
                     <button
