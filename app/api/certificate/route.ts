@@ -53,7 +53,7 @@ export async function POST(req: NextRequest) {
           error: 'no_cert',
           message:
             "We couldn't find a certificate for that email address. " +
-            'Please contact us at fallfest@aggies.ncat.edu and we will help you.',
+            'Please contact us at mygemailf1@gmail.com and we will help you.',
         },
         { status: 404 },
       )

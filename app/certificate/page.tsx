@@ -178,7 +178,6 @@ export default function CertificatePage() {
     form.level,
     form.prior_experience,
     form.prior_hardware,
-    form.event_hardware,
     form.outcome_concepts > 0,
     form.outcome_qiskit > 0,
     form.outcome_interest > 0,
@@ -427,22 +426,6 @@ export default function CertificatePage() {
                 ]}
                 value={form.prior_hardware}
                 onChange={(v) => set('prior_hardware', v)}
-              />
-            </div>
-
-            <div className="mt-5">
-              <label className={LABEL}>
-                During the event, did you run a program on real IBM Quantum hardware? *
-              </label>
-              <RadioChips
-                name="event_hardware"
-                options={[
-                  { label: 'Yes', value: 'yes' },
-                  { label: 'No', value: 'no' },
-                  { label: 'Not sure', value: 'not_sure' },
-                ]}
-                value={form.event_hardware}
-                onChange={(v) => set('event_hardware', v)}
               />
             </div>
           </section>
