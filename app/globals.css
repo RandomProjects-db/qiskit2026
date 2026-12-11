@@ -41,6 +41,7 @@
   --color-gold: var(--gold);
   --color-gold-foreground: var(--gold-foreground);
   --color-cyan: var(--cyan);
+  --color-lavender: var(--lavender);
   --color-pink: var(--pink);
   --color-pink-foreground: var(--pink-foreground);
   --color-cream: var(--cream);
@@ -63,8 +64,9 @@
   --gold: #b58b00;
   --gold-foreground: #1a1a2e;
   --cyan: #0084bd;
-  --pink: #ff006b;
-  --pink-foreground: #ffffff;
+  --lavender: #d4bbff;
+  --pink: #ff7eb6;
+  --pink-foreground: #060914;
   --cream: #e3e0d2;
 
   --background: #ffffff;
@@ -119,12 +121,6 @@
   .font-display {
     font-family: var(--font-display), sans-serif;
   }
-  .text-gradient-hero {
-    background-image: linear-gradient(100deg, #ff006b 0%, #ff6faa 40%, #e3e0d2 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
 }
 
 @keyframes fade-up {
@@ -158,7 +154,7 @@
   background: rgba(8, 7, 10, 0.22);
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
-  border: 1px solid rgba(255, 0, 107, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 12px;
   box-shadow:
     0 1px 0 hsla(0, 0%, 100%, 0.05),
@@ -172,11 +168,10 @@
 
 .forge-card:hover {
   background: rgba(8, 7, 10, 0.4);
-  border-color: rgba(255, 0, 107, 0.45);
+  border-color: rgba(212, 187, 255, 0.4);
   box-shadow:
     0 1px 0 hsla(0, 0%, 100%, 0.08),
-    0 20px 48px rgba(0, 0, 0, 0.5),
-    0 0 30px -8px rgba(255, 0, 107, 0.25);
+    0 20px 48px rgba(0, 0, 0, 0.5);
   transform: translateY(-2px);
 }
 

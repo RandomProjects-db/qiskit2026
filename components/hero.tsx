@@ -72,9 +72,9 @@ export function Hero() {
           <motion.span
             variants={item}
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-            className="inline-flex items-center gap-2 rounded-full border border-[#00E5FF]/30 bg-gradient-to-r from-[#00E5FF]/10 via-white/10 to-[#00BCD4]/10 px-7 py-3 text-sm font-semibold tracking-wide text-cream shadow-lg shadow-[#00E5FF]/10 backdrop-blur-xl sm:px-9 sm:text-base"
+            className="inline-flex items-center gap-2 rounded-full border border-[#D4BBFF]/30 bg-gradient-to-r from-[#D4BBFF]/10 via-white/10 to-[#00BCD4]/10 px-7 py-3 text-sm font-semibold tracking-wide text-cream shadow-lg shadow-[#D4BBFF]/10 backdrop-blur-xl sm:px-9 sm:text-base"
           >
-            <MapPin className="size-4 text-[#00E5FF]" />
+            <MapPin className="size-4 text-[#D4BBFF]" />
             at NC A&amp;T State University · JSNN
           </motion.span>
 
@@ -91,7 +91,7 @@ export function Hero() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="mt-6 text-balance font-display text-4xl font-bold leading-[1.05] tracking-tight text-cream sm:text-6xl lg:text-7xl"
           >
-            <span className="text-gradient-hero">Qiskit Fall Fest</span>
+            <span className="text-pink">Qiskit Fall Fest</span>
             <span className="mt-1 block">2026</span>
           </motion.h1>
 
@@ -111,10 +111,10 @@ export function Hero() {
             className="mt-8 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center"
           >
             <a
-              href="#register"
+              href="/certificate"
               className="group inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-pink px-8 py-3 font-semibold text-pink-foreground shadow-xl shadow-pink/30 transition-transform hover:scale-[1.03] active:scale-95 sm:w-auto"
             >
-              Register Now
+              Get your certificate
               <ArrowRight className="size-5 transition-transform group-hover:translate-x-1" />
             </a>
             <a

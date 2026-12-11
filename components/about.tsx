@@ -6,22 +6,22 @@ const FEATURES = [
   {
     title: 'Hands-on Qiskit',
     desc: 'Hands-on, browser-based Qiskit labs: write and run real quantum circuits.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
   {
     title: 'Community',
     desc: 'Meet students, faculty, and researchers exploring quantum.',
-    accent: '#FDB927',
+    accent: '#FF7EB6',
   },
   {
     title: 'Competition',
     desc: 'Team up for a friendly quantum coding challenge, with hackathon recognition and awards.',
-    accent: '#FF006B',
+    accent: '#FF7EB6',
   },
   {
     title: 'All Levels',
     desc: 'Curated tracks for beginners through advanced builders.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
 ]
 
@@ -29,17 +29,17 @@ const ACCOMPLISH = [
   {
     title: 'Workshops',
     desc: 'Guided labs walk you from your first qubit to multi-gate algorithms using Qiskit.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
   {
     title: 'Networking',
     desc: 'Connect with the quantum community: peers, mentors, and IBM Quantum advocates.',
-    accent: '#FDB927',
+    accent: '#FF7EB6',
   },
   {
     title: 'Competition',
     desc: 'Put your new skills to the test in a timed challenge, with hackathon recognition and awards.',
-    accent: '#FF006B',
+    accent: '#FF7EB6',
   },
 ]
 
@@ -47,27 +47,27 @@ const WHY = [
   {
     title: 'The Next Frontier',
     desc: 'Quantum computing is reshaping cryptography, chemistry, and optimization.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
   {
     title: 'Career Ready',
     desc: 'Early quantum skills set you apart as the industry scales rapidly.',
-    accent: '#FDB927',
+    accent: '#FF7EB6',
   },
   {
     title: 'Real Impact',
     desc: 'Tackle problems classical computers simply cannot solve efficiently.',
-    accent: '#FF006B',
+    accent: '#FF7EB6',
   },
 ]
 
 const PARTNERS = [
-  { name: 'IBM Quantum', href: 'https://quantum.ibm.com', accent: '#00E5FF' },
-  { name: 'Qiskit', href: 'https://qiskit.org', accent: '#FF006B' },
+  { name: 'IBM Quantum', href: 'https://quantum.ibm.com', accent: '#D4BBFF' },
+  { name: 'Qiskit', href: 'https://qiskit.org', accent: '#FF7EB6' },
   { name: 'NC A&T', href: 'https://www.ncat.edu', accent: '#FDB927' },
-  { name: 'JSNN', href: 'https://jsnn.ncat.uncg.edu/', accent: '#00E5FF' },
-  { name: 'College of Engineering', href: 'https://www.ncat.edu/coe/index.php', accent: '#FF006B' },
-  { name: 'Computational Data Science & Engineering', href: 'https://www.ncat.edu/coe/departments/cdse/index.php', accent: '#FDB927' },
+  { name: 'JSNN', href: 'https://jsnn.ncat.uncg.edu/', accent: '#D4BBFF' },
+  { name: 'College of Engineering', href: 'https://www.ncat.edu/coe/index.php', accent: '#FF7EB6' },
+  { name: 'Computational Data Science & Engineering', href: 'https://www.ncat.edu/coe/departments/cdse/index.php', accent: '#FF7EB6' },
 ]
 
 export function About() {
@@ -75,9 +75,6 @@ export function About() {
     <section id="about" className="scroll-mt-20 bg-[#060914]/30 py-20 md:py-28">
       <div className="mx-auto max-w-6xl rounded-3xl border border-white/10 bg-[#060914]/25 px-4 py-10 shadow-[0_24px_80px_rgba(0,0,0,0.28)] backdrop-blur-xl md:px-8 md:py-12">
         <Reveal className="max-w-3xl text-center md:text-left">
-          <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan">
-            About the Event
-          </p>
           <h2 className="mt-3 text-balance font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
             Three days to take your quantum leap
           </h2>
@@ -139,11 +136,11 @@ export function About() {
         {/* Partner links stay still for easier reading and reduced motion. */}
         <Reveal className="mt-14 border-t border-white/10 pt-8 md:mt-16">
           <div className="flex items-center justify-center gap-3">
-            <span aria-hidden="true" className="h-px w-8 bg-gradient-to-r from-transparent to-[#FF006B]" />
-            <p className="font-mono text-xs font-medium uppercase tracking-[0.24em] text-[#00E5FF]">
+            <span aria-hidden="true" className="h-px w-8 bg-gradient-to-r from-transparent to-[#FF7EB6]" />
+            <p className="font-mono text-xs font-medium uppercase tracking-[0.24em] text-[#D4BBFF]">
               Supported By
             </p>
-            <span aria-hidden="true" className="h-px w-8 bg-gradient-to-l from-transparent to-[#FDB927]" />
+            <span aria-hidden="true" className="h-px w-8 bg-gradient-to-l from-transparent to-[#FF7EB6]" />
           </div>
           <div className="mx-auto mt-5 flex max-w-5xl flex-wrap items-center justify-center gap-3">
             {PARTNERS.map((p) => (

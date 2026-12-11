@@ -14,7 +14,7 @@ const COLUMNS = [
       { label: 'About', href: '#about' },
       { label: 'Schedule', href: '#schedule' },
       { label: 'Speakers', href: '#speakers' },
-      { label: 'Register', href: '#register' },
+      { label: 'Certificate', href: '/certificate' },
     ],
   },
   {
@@ -118,7 +118,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="inline-flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-gold hover:text-gold-foreground active:bg-gold/80"
+                  className="inline-flex size-11 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-pink hover:text-lavender-foreground active:bg-pink/80"
                 >
                   <s.icon className="size-5" />
                 </a>

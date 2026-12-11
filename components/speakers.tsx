@@ -18,10 +18,10 @@ function SpeakerPhotoFallback({ name }: { name: string }) {
       className="relative flex h-full w-full items-center justify-center overflow-hidden bg-gradient-to-br from-[#0b1733] via-[#0a1024] to-[#161022]"
     >
       {/* soft glow */}
-      <div className="absolute size-40 rounded-full bg-[#00E5FF]/10 blur-3xl" />
+      <div className="absolute size-40 rounded-full bg-[#D4BBFF]/10 blur-3xl" />
       <div className="absolute size-28 rounded-full bg-[#6929C4]/15 blur-2xl" />
       {/* orbiting-atom glyph */}
-      <Atom className="relative size-20 text-[#00E5FF] drop-shadow-[0_0_12px_rgba(0,229,255,0.5)]" strokeWidth={1.25} />
+      <Atom className="relative size-20 text-[#D4BBFF] drop-shadow-[0_0_12px_rgba(212,187,255,0.5)]" strokeWidth={1.25} />
       <span className="absolute bottom-4 text-[10px] font-semibold uppercase tracking-[0.2em] text-white/50">
         Photo coming soon
       </span>
@@ -133,14 +133,11 @@ export function Speakers() {
     <section id="speakers" className="scroll-mt-20 bg-[#060914]/20 py-20 md:py-28">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan">
-            Speakers
-          </p>
           <h2 className="mt-3 text-balance font-display text-2xl font-bold text-white sm:text-4xl">
             Featured Speakers
           </h2>
           <p className="mt-4 text-pretty leading-relaxed text-white/85">
-            Leading voices from quantum research, industry, and academia — with more to be announced.
+            Leading voices from quantum research, industry, and academia.
           </p>
         </Reveal>
 
@@ -163,7 +160,7 @@ export function Speakers() {
                     role="button"
                     tabIndex={0}
                     aria-label={`View details for ${featured.name}`}
-                    className="forge-card group flex h-full cursor-pointer flex-col overflow-hidden p-0 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF006B]/50 sm:flex-row"
+                    className="forge-card group flex h-full cursor-pointer flex-col overflow-hidden p-0 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7EB6]/50 sm:flex-row"
                   >
                     <div className="relative aspect-square w-full shrink-0 overflow-hidden sm:w-72 sm:aspect-auto">
                       {featured.photo ? (
@@ -179,18 +176,18 @@ export function Speakers() {
                       <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-[#060914] to-transparent sm:hidden" />
                     </div>
                     <div className="flex flex-1 flex-col justify-center p-6 sm:p-8">
-                      <span className="mb-2 w-fit rounded-full bg-[#FF006B]/15 px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#FF4D8F]">
+                      <span className="mb-2 w-fit rounded-full bg-[#FF7EB6]/15 px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#FF7EB6]">
                         Featured Speaker
                       </span>
                       <h3 className="font-[family-name:var(--font-name)] text-3xl font-semibold leading-tight text-white sm:text-4xl">{featured.name}</h3>
-                      <p className="mt-1.5 text-base font-semibold text-[#FF4D8F]">{featured.title}</p>
+                      <p className="mt-1.5 text-base font-semibold text-lavender">{featured.title}</p>
                       <p className="mt-1 text-sm leading-relaxed text-white/85">{featured.affiliation}</p>
                       {featured.talkTitle && (
                         <p className="mt-3 text-base italic leading-relaxed text-white/90">
                           “{featured.talkTitle}”
                         </p>
                       )}
-                      <span className="mt-4 text-sm font-semibold text-[#FF4D8F]">Read bio →</span>
+                      <span className="mt-4 text-sm font-semibold text-[#FF7EB6]">Read bio →</span>
                     </div>
                   </article>
                 </Reveal>
@@ -214,7 +211,7 @@ export function Speakers() {
                       role="button"
                       tabIndex={0}
                       aria-label={`View details for ${s.name}`}
-                      className="forge-card group flex h-full cursor-pointer flex-col overflow-hidden p-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF006B]/50"
+                      className="forge-card group flex h-full cursor-pointer flex-col overflow-hidden p-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7EB6]/50"
                     >
                       {/* Square photo — distinguishes speakers from the round team avatars */}
                       <div className="relative aspect-square w-full overflow-hidden">
@@ -232,14 +229,14 @@ export function Speakers() {
                       </div>
                       <div className="flex flex-1 flex-col p-5">
                         <h3 className="font-[family-name:var(--font-name)] text-2xl font-semibold leading-tight text-white">{s.name}</h3>
-                        <p className="mt-1 text-base font-semibold leading-snug text-[#FF4D8F]">{s.title}</p>
+                        <p className="mt-1 text-base font-semibold leading-snug text-lavender">{s.title}</p>
                         <p className="mt-1 text-sm leading-relaxed text-white/85">{s.affiliation}</p>
                         {s.talkTitle && (
                           <p className="mt-3 text-base italic leading-relaxed text-white/90">
                             “{s.talkTitle}”
                           </p>
                         )}
-                        <span className="mt-auto pt-3 text-sm font-semibold text-[#FF4D8F]">
+                        <span className="mt-auto pt-3 text-sm font-semibold text-[#FF7EB6]">
                           Read bio →
                         </span>
                       </div>

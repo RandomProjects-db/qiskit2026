@@ -144,9 +144,6 @@ export function Register() {
       <div className="mx-auto max-w-2xl px-4 text-center">
         <Reveal>
           <div className="rounded-2xl border border-white/10 bg-white/5 p-12 backdrop-blur-xl">
-            <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-[#FF006B]">
-              Register
-            </p>
             <h2 className="mt-3 text-balance font-display text-2xl font-bold text-cream sm:text-4xl">
               Registration is closed
             </h2>
@@ -157,7 +154,7 @@ export function Register() {
               href="https://discord.gg/MVGJmv3AC"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-8 inline-flex min-h-11 items-center rounded-full border border-white/25 px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:border-[#00E5FF] hover:text-[#00E5FF]"
+              className="mt-8 inline-flex min-h-11 items-center rounded-full border border-white/25 px-6 py-2.5 text-sm font-semibold text-cream transition-colors hover:border-[#D4BBFF] hover:text-[#D4BBFF]"
             >
               Stay in touch on Discord
             </a>

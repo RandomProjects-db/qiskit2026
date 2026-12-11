@@ -181,7 +181,7 @@ function SocialLinks({ member, size = 'sm' }: { member: Organizer; size?: 'sm' |
           rel="noopener noreferrer"
           aria-label={`${member.name} on LinkedIn`}
           onClick={(e) => e.stopPropagation()}
-          className={`inline-flex ${dim} items-center justify-center rounded-full bg-gradient-to-br from-[#0084BD]/10 to-[#0084BD]/5 text-[#0084BD] transition-all duration-200 hover:from-[#0084BD] hover:to-[#005F87] hover:text-white hover:shadow-lg hover:shadow-[#0084BD]/25`}
+          className={`inline-flex ${dim} items-center justify-center rounded-full bg-gradient-to-br from-[#0F62FE]/10 to-[#0F62FE]/5 text-[#0F62FE] transition-all duration-200 hover:from-[#0F62FE] hover:to-[#005F87] hover:text-white hover:shadow-lg hover:shadow-[#0F62FE]/25`}
         >
           <LinkedInIcon className={icon} />
         </a>
@@ -193,7 +193,7 @@ function SocialLinks({ member, size = 'sm' }: { member: Organizer; size?: 'sm' |
           rel="noopener noreferrer"
           aria-label={`${member.name} on GitHub`}
           onClick={(e) => e.stopPropagation()}
-          className={`inline-flex ${dim} items-center justify-center rounded-full bg-gradient-to-br from-[#FF006B]/10 to-[#FF006B]/5 text-[#FF006B] transition-all duration-200 hover:from-[#FF006B] hover:to-[#C4004E] hover:text-white hover:shadow-lg hover:shadow-[#FF006B]/25`}
+          className={`inline-flex ${dim} items-center justify-center rounded-full bg-gradient-to-br from-[#FF7EB6]/10 to-[#FF7EB6]/5 text-[#FF7EB6] transition-all duration-200 hover:from-[#FF7EB6] hover:to-[#C4004E] hover:text-white hover:shadow-lg hover:shadow-[#FF7EB6]/25`}
         >
           <GitHubIcon className={icon} />
         </a>
@@ -249,11 +249,11 @@ export function MemberModal({ member, onClose }: { member: Organizer; onClose: (
 
         {/* Decorative glow */}
         <div className="pointer-events-none absolute -right-8 -top-8 size-32 rounded-full bg-gradient-to-br from-[#6929C4]/30 to-transparent blur-2xl" />
-        <div className="pointer-events-none absolute -bottom-8 -left-8 size-32 rounded-full bg-gradient-to-tr from-[#FF006B]/30 to-transparent blur-2xl" />
+        <div className="pointer-events-none absolute -bottom-8 -left-8 size-32 rounded-full bg-gradient-to-tr from-[#FF7EB6]/30 to-transparent blur-2xl" />
 
         {/* Large photo (or initials tile when no headshot yet) */}
         <div className="relative mx-auto mt-2 w-fit">
-          <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF006B] to-[#0084BD] opacity-60 blur-sm" />
+          <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF7EB6] to-[#0F62FE] opacity-60 blur-sm" />
           {member.photo ? (
             <img
               src={member.photo}
@@ -264,7 +264,7 @@ export function MemberModal({ member, onClose }: { member: Organizer; onClose: (
             />
           ) : (
             <div className="relative flex size-40 items-center justify-center rounded-full border-2 border-white/20 bg-gradient-to-br from-[#0b1733] to-[#161022]">
-              <span className="font-display text-5xl font-bold tracking-wide text-white drop-shadow-[0_0_14px_rgba(0,229,255,0.45)]">
+              <span className="font-display text-5xl font-bold tracking-wide text-white drop-shadow-[0_0_14px_rgba(212,187,255,0.45)]">
                 {personInitials(member.name)}
               </span>
             </div>
@@ -274,10 +274,10 @@ export function MemberModal({ member, onClose }: { member: Organizer; onClose: (
         <h3 id="member-modal-name" className="mt-5 font-[family-name:var(--font-name)] text-3xl font-semibold text-cream">
           {member.name}
         </h3>
-        <p className="mt-1 text-base font-semibold text-[#FF006B]">{member.title}</p>
+        <p className="mt-1 text-base font-semibold text-lavender">{member.title}</p>
         <p className="mt-1 text-sm text-cream/85">{member.affiliation}</p>
         {member.talkTitle && (
-          <p className="mt-3 rounded-lg border border-[#FF006B]/30 bg-[#FF006B]/10 px-3 py-2 text-base font-semibold text-cream">
+          <p className="mt-3 rounded-lg border border-[#FF7EB6]/30 bg-[#FF7EB6]/10 px-3 py-2 text-base font-semibold text-cream">
             “{member.talkTitle}”
           </p>
         )}
@@ -290,7 +290,7 @@ export function MemberModal({ member, onClose }: { member: Organizer; onClose: (
               href={member.website}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm font-semibold text-[#FF4D8F] underline-offset-2 hover:underline"
+              className="text-sm font-semibold text-[#FF7EB6] underline-offset-2 hover:underline"
             >
               {member.website.replace(/^https?:\/\//, '').replace(/\/$/, '')}
             </a>
@@ -309,9 +309,6 @@ export function Team() {
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         {/* The Team */}
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan">
-            The Team
-          </p>
           <h2 className="mt-3 text-balance font-display text-2xl font-bold text-white sm:text-4xl">
             The people making it happen
           </h2>
@@ -338,15 +335,15 @@ export function Team() {
                 role="button"
                 tabIndex={0}
                 aria-label={`View details for ${m.name}`}
-                className="forge-card group relative flex h-full cursor-pointer flex-col items-center overflow-hidden p-6 text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF006B]/50"
+                className="forge-card group relative flex h-full cursor-pointer flex-col items-center overflow-hidden p-6 text-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7EB6]/50"
               >
                 {/* Quantum circuit decoration */}
                 <div className="absolute -right-4 -top-4 size-24 rounded-full bg-gradient-to-br from-[#6929C4]/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-                <div className="absolute -bottom-2 -left-2 size-16 rounded-full bg-gradient-to-tr from-[#FF006B]/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                <div className="absolute -bottom-2 -left-2 size-16 rounded-full bg-gradient-to-tr from-[#FF7EB6]/10 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
                 {/* Avatar with quantum ring */}
                 <div className="relative">
-                  <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF006B] to-[#0084BD] opacity-0 blur-sm transition-opacity duration-300 group-hover:opacity-60" />
+                  <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF7EB6] to-[#0F62FE] opacity-0 blur-sm transition-opacity duration-300 group-hover:opacity-60" />
                   <img
                     src={m.photo || avatarUrl(m.name)}
                     alt={`${m.name}`}
@@ -358,7 +355,7 @@ export function Team() {
                 </div>
 
                 <h3 className="mt-4 font-[family-name:var(--font-name)] text-2xl font-semibold leading-tight text-white">{m.name}</h3>
-                <p className="mt-1 text-base font-semibold leading-snug text-[#FF4D8F]">{m.title}</p>
+                <p className="mt-1 text-base font-semibold leading-snug text-lavender">{m.title}</p>
                 <p className="mt-1 text-sm leading-snug text-white/85">{m.affiliation}</p>
                 <p className="mt-3 flex-1 text-[15px] leading-relaxed text-white/85">{m.bio ?? ''}</p>
 
@@ -374,9 +371,6 @@ export function Team() {
         {/* Faculty Advisors */}
         <Reveal className="mt-20">
           <div className="mx-auto max-w-2xl text-center">
-            <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan">
-              Advisors
-            </p>
             <h3 className="mt-3 font-display text-xl font-bold text-white sm:text-2xl">
               Faculty Advisors
             </h3>
@@ -390,7 +384,7 @@ export function Team() {
               <Reveal key={a.name} delay={i * 0.08}>
                 <article className="forge-card flex h-full flex-col items-center p-6 text-center">
                   <div className="relative">
-                    <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF006B] to-[#0084BD] opacity-30 blur-sm" />
+                    <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#6929C4] via-[#FF7EB6] to-[#0F62FE] opacity-30 blur-sm" />
                     <img
                       src={a.photo || avatarUrl(a.name)}
                       alt={a.name}
@@ -401,7 +395,7 @@ export function Team() {
                     />
                   </div>
                   <h4 className="mt-4 font-[family-name:var(--font-name)] text-2xl font-semibold leading-tight text-white">{a.name}</h4>
-                  <p className="mt-1 text-base font-semibold text-[#FF4D8F]">{a.title}</p>
+                  <p className="mt-1 text-base font-semibold text-lavender">{a.title}</p>
                   <p className="mt-1 text-sm leading-relaxed text-white/85">{a.affiliation}</p>
                 </article>
               </Reveal>

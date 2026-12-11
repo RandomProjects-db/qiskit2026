@@ -26,8 +26,8 @@ const STAGES: Stage[] = [
 ]
 
 const COLORS = {
-  dark: ['#5eead4', '#38bdf8', '#a78bfa', '#60a5fa', '#f472b6', '#34d399', '#fbbf24'],
-  light: ['#0f766e', '#0369a1', '#6d28d9', '#1d4ed8', '#be185d', '#047857', '#b45309'],
+  dark: ['#FF7EB6', '#D4BBFF', '#FF7EB6', '#78A9FF', '#D4BBFF', '#FF7EB6', '#D4BBFF'],
+  light: ['#be185d', '#6d28d9', '#be185d', '#1d4ed8', '#6d28d9', '#be185d', '#6d28d9'],
 }
 
 export function ParticleBackground() {

@@ -60,7 +60,7 @@ const FAQS: QA[] = [
           href="https://www.openquantum.com/signup?referral_code=ZX3F8VJK"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold text-[#00E5FF] underline underline-offset-2 hover:text-white"
+          className="font-semibold text-[#D4BBFF] underline underline-offset-2 hover:text-white"
         >
           Sign up on Open Quantum
         </a>
@@ -77,7 +77,7 @@ const FAQS: QA[] = [
           href="https://discord.gg/MVGJmv3AC"
           target="_blank"
           rel="noopener noreferrer"
-          className="font-semibold text-[#FDB927] underline underline-offset-2 hover:text-[#FDC94A]"
+          className="font-semibold text-[#FF7EB6] underline underline-offset-2 hover:text-[#FFB3D5]"
         >
           Discord
         </a>{' '}
@@ -93,9 +93,6 @@ export function Faq() {
     <section id="faq" className="scroll-mt-20 bg-[#060914]/20 py-20 md:py-28">
       <div className="mx-auto max-w-3xl px-4 md:px-6">
         <Reveal className="text-center">
-          <p className="font-[family-name:var(--font-mono-label)] text-xs font-medium uppercase tracking-[0.25em] text-cyan">
-            FAQ
-          </p>
           <h2 className="mt-3 text-balance font-display text-2xl font-bold text-white sm:text-4xl">
             Frequently asked questions
           </h2>
@@ -108,11 +105,11 @@ export function Faq() {
           {FAQS.map((item, i) => (
             <Reveal key={item.q} delay={(i % 4) * 0.05}>
               <details className="forge-card group p-0">
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 text-left font-display text-base font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FDB927]/60 [&::-webkit-details-marker]:hidden">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 text-left font-display text-base font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#FF7EB6]/60 [&::-webkit-details-marker]:hidden">
                   <span>{item.q}</span>
                   <span
                     aria-hidden="true"
-                    className="flex size-9 shrink-0 items-center justify-center rounded-full border border-[#00E5FF]/40 bg-[#00E5FF]/10 text-[#00E5FF] transition-all duration-300 group-hover:border-[#00E5FF] group-hover:bg-[#00E5FF]/20 group-open:rotate-45 group-open:border-[#FF006B] group-open:bg-[#FF006B] group-open:text-white"
+                    className="flex size-9 shrink-0 items-center justify-center rounded-full border border-[#D4BBFF]/40 bg-[#D4BBFF]/10 text-[#D4BBFF] transition-all duration-300 group-hover:border-[#D4BBFF] group-hover:bg-[#D4BBFF]/20 group-open:rotate-45 group-open:border-[#FF7EB6] group-open:bg-[#FF7EB6] group-open:text-white"
                   >
                     <Plus className="size-5" strokeWidth={2.25} />
                   </span>

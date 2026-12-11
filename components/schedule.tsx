@@ -13,9 +13,9 @@ import {
 type Level = 'Beginner' | 'Intermediate' | 'All Levels'
 
 const LEVEL_STYLES: Record<Level, string> = {
-  Beginner: 'bg-emerald-500/15 text-emerald-700',
-  Intermediate: 'bg-amber-500/15 text-amber-700',
-  'All Levels': 'bg-cyan/15 text-cyan',
+  Beginner: 'bg-lavender/15 text-lavender',
+  Intermediate: 'bg-lavender/15 text-lavender',
+  'All Levels': 'bg-lavender/15 text-lavender',
 }
 
 const DAYS: {
@@ -205,25 +205,25 @@ const PREREQS: {
     icon: 'programming',
     title: 'Programming',
     desc: 'Basic Python is helpful but not required.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
   {
     icon: 'hardware',
     title: 'Hardware',
     desc: 'A laptop; we run everything in the cloud.',
-    accent: '#FDB927',
+    accent: '#FF7EB6',
   },
   {
     icon: 'software',
     title: 'Software',
     desc: 'Just a browser. No local install needed.',
-    accent: '#FF006B',
+    accent: '#FF7EB6',
   },
   {
     icon: 'enthusiasm',
     title: 'Enthusiasm',
     desc: 'Curiosity is the only real prerequisite.',
-    accent: '#00E5FF',
+    accent: '#D4BBFF',
   },
 ]
 
@@ -316,7 +316,7 @@ function SubEvent({
   const photo = speakerPhoto(e.speaker)
   return (
     <div className="forge-card p-4">
-      <div className="flex items-center gap-2 text-sm font-semibold text-cyan">
+      <div className="flex items-center gap-2 text-sm font-semibold text-lavender">
         <Clock className="size-4" />
         {e.time}
       </div>
@@ -331,7 +331,7 @@ function SubEvent({
             className="size-11 shrink-0 rounded-full border border-white/20 object-cover"
           />
         ) : (
-          <User className="size-4 text-gold" />
+          <User className="size-4 text-lavender" />
         )}
         <span className="font-medium">{e.speaker}</span>
       </div>
@@ -344,9 +344,6 @@ export function Schedule() {
     <section id="schedule" className="scroll-mt-20 bg-[#060914]/25 py-20 md:py-28">
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="font-display text-sm font-semibold uppercase tracking-[0.2em] text-cyan">
-            Schedule
-          </p>
           <h2 className="mt-3 text-balance font-display text-2xl font-bold text-white sm:text-4xl">
             Three days, one quantum leap
           </h2>
@@ -386,7 +383,7 @@ export function Schedule() {
                     <p className="text-sm leading-relaxed text-white/85">{d.desc}</p>
                   </div>
                   {/* Expand / Collapse hint next to the chevron */}
-                  <span className="ml-auto mr-1 self-center text-xs font-semibold uppercase tracking-wide text-[#FF4D8F]">
+                  <span className="ml-auto mr-1 self-center text-xs font-semibold uppercase tracking-wide text-[#FF7EB6]">
                     <span className="group-aria-expanded/accordion-trigger:hidden">Expand</span>
                     <span className="hidden group-aria-expanded/accordion-trigger:inline">Collapse</span>
                   </span>
@@ -407,7 +404,7 @@ export function Schedule() {
         <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <Reveal className="lg:col-span-1">
             <div className="forge-card flex h-full flex-col p-6">
-              <span className="flex size-11 items-center justify-center rounded-xl bg-cyan/10 text-cyan">
+              <span className="flex size-11 items-center justify-center rounded-xl bg-lavender/10 text-lavender">
                 <MapPin className="size-5" />
               </span>
               <h3 className="mt-4 font-display text-lg font-bold text-white">Venue</h3>
@@ -432,7 +429,7 @@ export function Schedule() {
                 href="https://www.google.com/maps/dir/?api=1&destination=36.056860264209135,-79.74442397439853"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#FF4D8F] transition-colors hover:text-[#FF006B]"
+                className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-[#FF7EB6] transition-colors hover:text-[#FF7EB6]"
               >
                 <MapPin className="size-4" />
                 Get directions
@@ -447,7 +444,7 @@ export function Schedule() {
 
           <Reveal delay={0.1} className="lg:col-span-2">
             <div className="relative h-full overflow-hidden rounded-2xl border border-white/10 bg-[#060914]/60 p-6 shadow-xl backdrop-blur-xl sm:p-8">
-              <span aria-hidden="true" className="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[#00E5FF]/70 to-transparent" />
+              <span aria-hidden="true" className="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-[#D4BBFF]/70 to-transparent" />
               <h3 className="font-display text-xl font-bold text-white sm:text-2xl">
                 Prerequisites
               </h3>

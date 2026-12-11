@@ -28,7 +28,7 @@ export function BackToTop() {
       aria-label="Back to top"
       aria-hidden={!visible}
       tabIndex={visible ? 0 : -1}
-      className={`fixed bottom-5 right-5 z-40 flex size-12 items-center justify-center rounded-full border border-[#00E5FF]/50 bg-[#060914]/85 text-[#00E5FF] shadow-[0_0_24px_rgba(0,229,255,0.25)] backdrop-blur-md transition-all duration-300 hover:border-[#00E5FF] hover:bg-[#00E5FF] hover:text-[#060914] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:bottom-8 md:right-8 ${
+      className={`fixed bottom-5 right-5 z-40 flex size-12 items-center justify-center rounded-full border border-[#D4BBFF]/50 bg-[#060914]/85 text-[#D4BBFF] shadow-[0_0_24px_rgba(212,187,255,0.25)] backdrop-blur-md transition-all duration-300 hover:border-[#D4BBFF] hover:bg-[#D4BBFF] hover:text-[#060914] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:bottom-8 md:right-8 ${
         visible ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-4 opacity-0'
       }`}
     >

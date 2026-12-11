@@ -22,7 +22,7 @@ const NAV_LINKS = [
   { label: 'FAQ', href: '#faq' },
   { label: 'Setup', href: '/setup' },
   { label: 'Learn', href: '/learn' },
-  { label: 'Register', href: '#register' },
+  { label: 'Certificate', href: '/certificate' },
 ]
 
 export function Navbar() {
@@ -62,7 +62,7 @@ export function Navbar() {
 
         {/* Desktop links */}
         <div className="hidden items-center gap-1 lg:flex">
-          {NAV_LINKS.filter((link) => link.href !== '#register').map((link) => (
+          {NAV_LINKS.filter((link) => link.href !== '/certificate').map((link) => (
             <a
               key={link.href}
               href={link.href}
@@ -83,10 +83,10 @@ export function Navbar() {
             </svg>
           </a>
           <a
-            href="#register"
+            href="/certificate"
             className="ml-1 inline-flex min-h-11 items-center rounded-full bg-pink px-6 py-2.5 text-sm font-semibold text-pink-foreground shadow-lg shadow-pink/25 transition-transform hover:scale-[1.03] active:scale-95"
           >
-            Register Now
+            Get certificate
           </a>
         </div>
 
@@ -111,7 +111,7 @@ export function Navbar() {
               <SheetTitle className="font-display text-cream">Menu</SheetTitle>
             </SheetHeader>
             <div className="flex min-h-0 flex-1 flex-col gap-1 overflow-y-auto overscroll-contain px-4 py-4">
-              {NAV_LINKS.filter((link) => link.href !== '#register').map((link) => (
+              {NAV_LINKS.filter((link) => link.href !== '/certificate').map((link) => (
                 <SheetClose
                   key={link.href}
                   nativeButton={false}
@@ -134,12 +134,12 @@ export function Navbar() {
                 nativeButton={false}
                 render={
                   <a
-                    href="#register"
-                    className="flex min-h-12 w-full items-center justify-center rounded-xl bg-gold py-3 font-semibold text-gold-foreground transition-transform active:scale-[0.98]"
+                    href="/certificate"
+                    className="flex min-h-12 w-full items-center justify-center rounded-xl bg-pink py-3 font-semibold text-lavender-foreground transition-transform active:scale-[0.98]"
                   />
                 }
               >
-                Register Now
+                Get your certificate
               </SheetClose>
             </div>
           </SheetContent>
